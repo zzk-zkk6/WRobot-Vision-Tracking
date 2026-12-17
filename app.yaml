@@ -1,0 +1,13 @@
+id: wrobot_person_track
+name: WRobot Person Track
+version: 1.4.2
+author: WRobot
+icon: ''
+desc: Follow a person with the MaixCAM Pro pan and tilt gimbal and optional WRobot live preview.
+files:
+  - main.py
+  - control.py
+  - face_aim.py
+  - tracking.py
+  - gimbal.py
+  - wrobot_wifi_preview.py
